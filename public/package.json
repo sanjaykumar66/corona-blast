@@ -15,7 +15,7 @@
     ]
   },
   "devDependencies": {
-    "cross-env": "^3.0.0",
+    "cross-env": "^10.1.0",
     "semistandard": "^9.0.0",
     "snazzy": "^4.0.1",
     "webpack": "^1.13.2",
